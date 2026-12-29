@@ -5,7 +5,7 @@ go 1.27.3
 require (
 	github.com/go-logr/logr v1.4.4
 	github.com/google/go-github/v53 v53.2.0
-	github.com/onsi/ginkgo/v2 v2.40.2
+	github.com/onsi/ginkgo/v2 v2.40.3
 	github.com/onsi/gomega v1.47.5
 	github.com/shipwright-io/build v0.22.2
 	github.com/tektoncd/pipeline v1.18.0
